@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indice de Masa Corporal</title>
+</head>
+
+<body>
+    <h2>Indice de Masa Corporal</h2>
+    <table>
+        <tr>
+            <td>Peso en kg</td>
+            <td><input id="peso"></td>
+        </tr>
+        <tr>
+            <td>Talla mts</td>
+            <td><input id="talla"></td>
+        </tr>
+        <tr>
+            <td colspan="2"><button onclick="proceso()">Calcular</button></td>
+        </tr>
+        <tr>
+            <td>
+                <h2 id="res"></h2>
+            </td>
+            <td><img id="foto" width="200" height="200"></td>
+        </tr>
+    </table>
+
+
+    <script>
+        function proceso(){
+            let talla = Number(document.getElementById("talla").value);
+            let peso = Number(document.getElementById("peso").value);
+            let imc = peso/(talla*talla);
+            if(imc <= 16) pic="flaco";
+            else if(imc <=24) pic = "normal";
+            else pic="gordo";
+            document.getElementById("res").innerHTML=`imc=${imc.toFixed(2)}`;
+            document.getElementById("foto").src=`signo/${pic}.jpg`;
+        }
+    </script>
+</body>
+
+</html>

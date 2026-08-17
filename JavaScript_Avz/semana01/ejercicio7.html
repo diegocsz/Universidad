@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo</title>
+</head>
+
+<body>
+    <h2>Turismo</h2>
+    <table>
+        <tr>
+            <tr>
+                <td>Nombre del pasajero</td>
+                <td><input id="nombre"></td>
+            </tr>
+            <td>Seleccione lugar</td>
+            <td>
+                <select id="curso">
+                <option value="ancash">ANCASH</option>
+                <option value="arequipa">AREQUIPA</option>
+                <option value="ayacucho">AYACUCHO</option>
+                <option value="cajamarca">CAJAMARCA</option>
+                <option value="cuzco">CUZCO</option>
+                <option value="huanuco">HUANUCO</option>
+                <option value="lambayeque">LAMBAYEQUE</option>
+                <option value="moquegua">MOQUEGUA</option>
+                <option value="tacna">TACNA</option>
+                <option value="tumbes">TUMBES</option>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h2 id="res"></h2>
+            </td>
+            <td><img id="foto" width="200" height="200"></td>
+        </tr>
+        <tr>
+            <td>Costo</td>
+            <td><input id="costo"></td>
+        </tr>
+        <tr>
+            <td>Tipo de pasajero</td>
+            <td>
+                <input type="radio" id="6m" name="tipo" value="estudiante">
+                <label id="estudiante">Estudiante</label>
+                <input type="radio" id="12m" name="tipo" value="nino">
+                <label id="nino">Niño</label>
+                <input type="radio" id="18m" name="tipo" value="adulto">
+                <label id="adulto">Adulto</label>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"><button id="btn">Procesar</button></td>
+        </tr>
+    </table>
+
+    <script src="js/ejercicio7.js"></script>
+</body>
+
+</html>

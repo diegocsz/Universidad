@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestamos</title>
+</head>
+
+<body>
+    <h2>Prestamos</h2>
+    <table>
+        <tr>
+            <td>Ingrese importe del prestamo</td>
+            <td><input id="importe"></td>
+        </tr>
+        <tr>
+            <td>Seleccione meses</td>
+            <td>
+                <input type="radio" id="6m" name="meses" value="6m">
+                <label for="6m">6m</label>
+                <input type="radio" id="12m" name="meses" value="12m">
+                <label for="12m">12m</label>
+                <input type="radio" id="18m" name="meses" value="18m">
+                <label for="18m">18m</label>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2"><button id="btn">Procesar</button></td>
+        </tr>
+        <tr>
+            <td>
+                <h2 id="res"></h2>
+            </td>
+        </tr>
+    </table>
+
+    <script src="js/ejercicio6.js"></script>
+</body>
+
+</html>

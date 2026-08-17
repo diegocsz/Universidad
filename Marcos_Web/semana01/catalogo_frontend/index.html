@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de productos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Catálogo de Productos</h1>
+        <p>Mi primera aplicación Front End</p>
+    </header>
+    <main>
+        
+        <section>
+            <h2>Productos</h2>
+            <label for="filtro">Buscar por nombre:</label>
+            <input type="text" id="filtro" placeholder="Ingrese el nombre del producto">
+            <div id="productos"></div>
+        </section>
+        <section class="carrito">
+            <h2>Carrito</h2>
+            <p>
+                Productos:
+                <span id="cantidad">0</span>
+                <span id="listar"></span>
+            </p>
+            <p>
+                Total:
+                S/ <span id="total">0.00</span>
+            </p>
+            <button id="vaciar">Vaciar</button>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+
+</html>
